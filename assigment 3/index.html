@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Feedback Form</title>
+</head>
+<body>
+
+  <h1>Customer Feedback Form</h1>
+
+  <form action="/submit-feedback" method="post">
+    <fieldset>
+      <legend>Your Details</legend>
+
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Your Feedback</legend>
+
+      <label for="rating">Rate our service:</label><br>
+      <select id="rating" name="rating">
+        <option value="excellent">Excellent</option>
+        <option value="good">Good</option>
+        <option value="average">Average</option>
+        <option value="poor">Poor</option>
+      </select><br><br>
+
+      <label for="comments">Comments:</label><br>
+      <textarea id="comments" name="comments" rows="5" cols="40"></textarea><br><br>
+
+      <label>
+        <input type="checkbox" name="subscribe">
+        Subscribe to our newsletter
+      </label><br><br>
+    </fieldset>
+
+    <input type="submit" value="Submit Feedback">
+  </form>
+
+</body>
+</html>
